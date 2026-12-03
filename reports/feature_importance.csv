@@ -1,0 +1,16 @@
+Feature,Importance
+num__Attendance,3.2399806777643647
+num__Hours_Studied,2.3060750577984095
+cat__Parental_Involvement_Low,1.5128882524965406
+cat__Parental_Involvement_High,1.434557849390784
+cat__Access_to_Resources_Low,1.2822322654169955
+cat__Access_to_Resources_High,1.1529246933830626
+cat__Motivation_Level_Low,1.1132567453466058
+cat__Teacher_Quality_High,0.9667745478231522
+cat__Teacher_Quality_Low,0.9603284970650342
+cat__Internet_Access_Yes,0.8326668380625571
+cat__Parental_Education_Level_Postgraduate,0.8303831076929843
+cat__Internet_Access_No,0.8212841920129756
+cat__Peer_Influence_Positive,0.8010994029063631
+cat__Distance_from_Home_Far,0.8008373516704826
+cat__Motivation_Level_High,0.7733089548736745
